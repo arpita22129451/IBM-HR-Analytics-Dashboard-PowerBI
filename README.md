@@ -55,7 +55,8 @@ IBM HR Analytics Employee Attrition Dataset
 
 Example:
 
-![Dashboard](dashboard.png)
+<img width="1280" height="720" alt="1785155264458" src="https://github.com/user-attachments/assets/c8ad4f6e-ed10-4eca-90cb-16323c779648" />
+
 
 ---
 
